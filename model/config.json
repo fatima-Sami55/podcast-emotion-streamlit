@@ -1,0 +1,21 @@
+{
+  "encoder_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "in_dim": 384,
+  "hidden_dim": 192,
+  "dropout": 0.3,
+  "classes": [
+    "neutral",
+    "anger",
+    "happy",
+    "hopeful",
+    "sad",
+    "sarcastic",
+    "contempt",
+    "excited",
+    "surprise",
+    "sympathetic",
+    "disgust",
+    "fear"
+  ],
+  "max_length": 160
+}

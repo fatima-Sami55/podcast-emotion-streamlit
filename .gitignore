@@ -1,0 +1,12 @@
+*.csv
+*.csv.gz
+*.mp3
+*.wav
+*.ogg
+*.m4a
+*.flac
+__pycache__/
+.venv/
+.env*
+.DS_Store
+Thumbs.db
